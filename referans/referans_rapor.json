@@ -1,0 +1,188 @@
+{
+  "toplam_satir": 30240,
+  "gecerli_kayit": 22643,
+  "gecersiz_kayit": 7597,
+  "sensorler": {
+    "S01": {
+      "kayit": 980,
+      "nem_ort": 46.28,
+      "nem_min": 41.3,
+      "nem_max": 51.2,
+      "sulama_toplam": 0.0
+    },
+    "S03": {
+      "kayit": 989,
+      "nem_ort": 36.65,
+      "nem_min": 31.8,
+      "nem_max": 41.8,
+      "sulama_toplam": 513.7
+    },
+    "S04": {
+      "kayit": 997,
+      "nem_ort": 51.98,
+      "nem_min": 47.1,
+      "nem_max": 57.1,
+      "sulama_toplam": 0.0
+    },
+    "S05": {
+      "kayit": 986,
+      "nem_ort": 31.37,
+      "nem_min": 26.3,
+      "nem_max": 36.2,
+      "sulama_toplam": 1344.5
+    },
+    "S06": {
+      "kayit": 984,
+      "nem_ort": 37.28,
+      "nem_min": 32.3,
+      "nem_max": 42.3,
+      "sulama_toplam": 389.5
+    },
+    "S07": {
+      "kayit": 987,
+      "nem_ort": 47.02,
+      "nem_min": 42.0,
+      "nem_max": 52.0,
+      "sulama_toplam": 0.0
+    },
+    "S09": {
+      "kayit": 984,
+      "nem_ort": 47.97,
+      "nem_min": 43.2,
+      "nem_max": 53.2,
+      "sulama_toplam": 0.0
+    },
+    "S11": {
+      "kayit": 984,
+      "nem_ort": 42.73,
+      "nem_min": 37.7,
+      "nem_max": 47.7,
+      "sulama_toplam": 0.0
+    },
+    "S12": {
+      "kayit": 991,
+      "nem_ort": 19.65,
+      "nem_min": 14.6,
+      "nem_max": 24.6,
+      "sulama_toplam": 1358.0
+    },
+    "S14": {
+      "kayit": 979,
+      "nem_ort": 27.99,
+      "nem_min": 23.1,
+      "nem_max": 33.1,
+      "sulama_toplam": 1452.0
+    },
+    "S15": {
+      "kayit": 991,
+      "nem_ort": 20.65,
+      "nem_min": 15.8,
+      "nem_max": 25.8,
+      "sulama_toplam": 1360.7
+    },
+    "S16": {
+      "kayit": 984,
+      "nem_ort": 26.29,
+      "nem_min": 21.2,
+      "nem_max": 31.1,
+      "sulama_toplam": 1464.6
+    },
+    "S17": {
+      "kayit": 982,
+      "nem_ort": 21.42,
+      "nem_min": 16.5,
+      "nem_max": 26.5,
+      "sulama_toplam": 1613.9
+    },
+    "S18": {
+      "kayit": 974,
+      "nem_ort": 27.76,
+      "nem_min": 22.7,
+      "nem_max": 32.7,
+      "sulama_toplam": 1464.6
+    },
+    "S19": {
+      "kayit": 980,
+      "nem_ort": 40.29,
+      "nem_min": 35.3,
+      "nem_max": 45.2,
+      "sulama_toplam": 0.0
+    },
+    "S21": {
+      "kayit": 983,
+      "nem_ort": 30.96,
+      "nem_min": 26.0,
+      "nem_max": 36.0,
+      "sulama_toplam": 1402.5
+    },
+    "S22": {
+      "kayit": 984,
+      "nem_ort": 25.46,
+      "nem_min": 20.3,
+      "nem_max": 30.3,
+      "sulama_toplam": 1637.5
+    },
+    "S23": {
+      "kayit": 987,
+      "nem_ort": 27.2,
+      "nem_min": 22.3,
+      "nem_max": 32.3,
+      "sulama_toplam": 1672.6
+    },
+    "S24": {
+      "kayit": 986,
+      "nem_ort": 50.82,
+      "nem_min": 45.8,
+      "nem_max": 55.8,
+      "sulama_toplam": 0.0
+    },
+    "S25": {
+      "kayit": 981,
+      "nem_ort": 40.65,
+      "nem_min": 35.7,
+      "nem_max": 45.7,
+      "sulama_toplam": 0.0
+    },
+    "S26": {
+      "kayit": 987,
+      "nem_ort": 39.18,
+      "nem_min": 34.3,
+      "nem_max": 44.3,
+      "sulama_toplam": 93.5
+    },
+    "S29": {
+      "kayit": 973,
+      "nem_ort": 23.62,
+      "nem_min": 18.7,
+      "nem_max": 28.7,
+      "sulama_toplam": 1479.2
+    },
+    "S30": {
+      "kayit": 990,
+      "nem_ort": 31.24,
+      "nem_min": 26.3,
+      "nem_max": 36.3,
+      "sulama_toplam": 1218.4
+    }
+  },
+  "gunluk_sulama": {
+    "2026-06-01": 2587.4,
+    "2026-06-02": 2629.1,
+    "2026-06-03": 2609.6,
+    "2026-06-04": 2769.9,
+    "2026-06-05": 2742.5,
+    "2026-06-06": 2523.4,
+    "2026-06-07": 2603.3
+  },
+  "kritik_sensorler": [
+    "S12",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S22",
+    "S23",
+    "S29"
+  ]
+}
